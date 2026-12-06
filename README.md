@@ -151,6 +151,18 @@ Reach me on:
 <a href="https://playwright.dev/" target="_blank" rel="noreferrer">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" alt="Playwright" width="50" />
 </a>
+<a href="https://vitest.dev/" target="_blank" rel="noreferrer">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitest/vitest-original.svg" alt="Vitest" width="50" />
+</a>
+<a href="https://pnpm.io/" target="_blank" rel="noreferrer">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pnpm/pnpm-original.svg" alt="pnpm" width="50" />
+</a>
+<a href="https://yarnpkg.com/" target="_blank" rel="noreferrer">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/yarn/yarn-original.svg" alt="Yarn" width="50" />
+</a>
+<a href="https://modelcontextprotocol.io/" target="_blank" rel="noreferrer">
+<img src="https://modelcontextprotocol.io/favicon.svg" alt="MCP" width="50" />
+</a>
 
 <h3 align="left">A few projects worth a look :</h3>
 
